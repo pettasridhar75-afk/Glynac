@@ -1,0 +1,11 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Public+Sans:wght@400;500;700&display=swap");
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-slate-100 text-ink dark:bg-ink dark:text-slate-100;font-family:"Public Sans",sans-serif}
+h1,h2{font-family:Newsreader,serif}
+@layer components{
+.card{@apply rounded-lg border border-slate-300 bg-white p-4 dark:border-slate-700 dark:bg-slate-900}
+.btn{@apply rounded border border-slate-300 px-3 py-1 text-sm transition hover:border-gold hover:bg-gold/10 dark:border-slate-600}
+.inp{@apply rounded border border-slate-300 bg-transparent px-2 py-1 text-sm dark:border-slate-600 dark:bg-slate-900}
+.pop{animation:pop .25s cubic-bezier(.2,.8,.2,1)}}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
